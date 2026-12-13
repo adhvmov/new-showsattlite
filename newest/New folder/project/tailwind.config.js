@@ -1,0 +1,85 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#f0f7ff',
+          100: '#e0effe',
+          200: '#bae0fd',
+          300: '#7cc5fb',
+          400: '#36a4f5',
+          500: '#0c87e8',
+          600: '#006bc7',
+          700: '#0054a1',
+          800: '#004985',
+          900: '#003e6f',
+          950: '#00254a',
+        },
+        secondary: {
+          50: '#f5f9fb',
+          100: '#e0f1f8',
+          200: '#c1e2f2',
+          300: '#92cce7',
+          400: '#5cafd8',
+          500: '#3891c3',
+          600: '#2c75a5',
+          700: '#265e85',
+          800: '#244f6f',
+          900: '#224460',
+          950: '#0f2b3f',
+        },
+        accent: {
+          50: '#fffaeb',
+          100: '#fff0c6',
+          200: '#ffe088',
+          300: '#ffc94a',
+          400: '#ffb01f',
+          500: '#fa9305',
+          600: '#dd6e02',
+          700: '#b74d06',
+          800: '#943b0c',
+          900: '#7a310e',
+          950: '#461604',
+        },
+        gray: {
+          50: '#f9fafb',
+          100: '#f3f4f6',
+          200: '#e5e7eb',
+          300: '#d1d5db',
+          400: '#9ca3af',
+          500: '#6b7280',
+          600: '#4b5563',
+          700: '#374151',
+          800: '#1f2937',
+          900: '#111827',
+          950: '#030712',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+      },
+      boxShadow: {
+        'soft': '0 2px 15px rgba(0, 0, 0, 0.06)',
+        'product': '0 4px 12px rgba(0, 0, 0, 0.08)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.5s ease-in-out',
+        'slide-up': 'slideUp 0.5s ease-out',
+        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideUp: {
+          '0%': { transform: 'translateY(10px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};

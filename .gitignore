@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+*.zip
+.env
+.env.*
+!.env.example
+*.session
+__pycache__/
+*.pyc
+.qodo/
+.DS_Store
+*.log
